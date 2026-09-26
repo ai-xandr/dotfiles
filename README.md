@@ -18,7 +18,7 @@ chmod +x install.sh
 ## Technical Details
 
 - **Zsh** — fast interactive shell with sensible defaults, prompt, autosuggestions and highlighting (`zsh/.zshrc`).
-- **Alacritty** — terminal configuration and color scheme (`alacritty/alacritty.toml`).
+- **Alacritty** — terminal configuration and color scheme (`macos/alacritty.toml`, `linux/alacritty.toml`).
 - **Vim** — minimal, ergonomic `.vimrc` for comfortable editing (`vim/.vimrc`).
 - **Tmux** — lightweight session defaults tuned for clipboard and Alacritty (`tmux/.tmux.conf`).
 - **Firefox** — small UI improvements via `userChrome.css` / `userContent.css` (manual enable required).
@@ -27,24 +27,24 @@ chmod +x install.sh
 
 ```text
 .
-├── alacritty
-│   ├── .config
-│   │   └── alacritty
-│   └── alacritty.toml
 ├── firefox
 │   ├── img
 │   │   └── dark-gradient-background.jpg
 │   ├── userChrome.css
 │   └── userContent.css
-├── .screenshots
-│   ├── firefox-preview.png
-│   └── zsh-preview.png
+├── linux
+│   └── alacritty.toml
+├── macos
+│   └── alacritty.toml
 ├── tmux
 │   └── .tmux.conf
 ├── vim
 │   └── .vimrc
 ├── zsh
 │   └── .zshrc
+├── .screenshots
+│   ├── firefox-preview.png
+│   └── zsh-alacritty-preview.png
 ├── install.sh
 └── README.md
 ```
