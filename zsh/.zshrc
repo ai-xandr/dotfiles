@@ -97,7 +97,7 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
 
 copy-input() {
-    print -rn -- "$BUFFER" | (command -v pbcopy >/dev/null && pbcopy || command -v wl-copy >/dev/null && wl-copy || xclip -selection clipboard)
+    print -rn -- "$BUFFER" | (command -v pbcopy >/dev/null && pbcopy) || (command -v wl-copy >/dev/null && wl-copy) || xclip -selection clipboard
     zle -M "line copied"
 }
 zle -N copy-input
