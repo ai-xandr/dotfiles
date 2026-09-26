@@ -1,0 +1,58 @@
+[env]
+TERM = "alacritty"
+
+[window]
+padding = { x = 14, y = 14 }
+opacity = 1
+decorations = "full"
+
+[font]
+normal = { family = "Hack", style = "Regular" }
+bold = { family = "Hack", style = "Bold" }
+size = 13.0
+
+[colors.primary]
+background = "#1e1e1e"
+foreground = "#f5f5f5"
+
+[colors.normal]
+black =   "#1e1e1e"
+red =     "#ff6b6b"
+green =   "#81c995"
+yellow =  "#fdd663"
+blue =    "#8ab4f8"
+magenta = "#c58af9"
+cyan =    "#82d1ff"
+white =   "#e3e3e3"
+
+[colors.bright]
+black =   "#666666"
+red =     "#ff5252"
+green =   "#b9f6ca"
+yellow =  "#ffe57f"
+blue =    "#b3d1ff"
+magenta = "#d1a3ff"
+cyan =    "#a4f4ff"
+white =   "#ffffff"
+
+[colors.selection]
+text = "#ffffff"
+background = "#44475a"
+
+[keyboard]
+bindings = [
+  { key = 8,  mods = "Command", action = "Copy" },
+  { key = 8,  mods = "Command", mode = "Vi|~Search", action = "ClearSelection" },
+  { key = 9,  mods = "Command", mode = "~Vi", action = "Paste" },
+  { key = 9,  mods = "Command", mode = "Vi|Search", action = "Paste" },
+  { key = "е", mods = "Command", action = "CreateNewTab" },
+  { key = "ц", mods = "Command", action = "Quit" },
+  { key = 0,  mods = "Command", chars = "\x1b[1155~" },
+  { key = "Insert", mods = "Shift", action = "Paste" },
+]
+
+[mouse]
+hide_when_typing = true
+bindings = [
+  { mouse = "Right", action = "Paste" }
+]
